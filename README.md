@@ -1,5 +1,11 @@
 # Identificador Inteligente de Flores 🌸
 
+> Rede neural (MLP, Scikit-learn) que classifica a espécie de uma flor Iris a partir de quatro medidas, com interface web em **Streamlit**.
+>
+> **Stack:** Python · Scikit-learn · NumPy · Joblib · Streamlit
+
+![Aplicação identificando uma flor Setosa e mostrando as probabilidades](docs/flores-app.png)
+
 Projeto da disciplina de Inteligência Artificial. A ideia é treinar uma **rede neural artificial** para identificar três espécies de flores a partir de quatro medidas e depois usar essa rede em uma aplicação simples no navegador.
 
 Este README foi feito para quem está começando do zero. Não precisa conhecer redes neurais para conseguir rodar o projeto.
